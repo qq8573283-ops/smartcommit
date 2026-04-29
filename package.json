@@ -1,0 +1,16 @@
+{
+  "name": "smartcommit",
+  "version": "1.0.0",
+  "description": "AI 多 Agent 协作代码变更分析工具 — 自动分析 Git Diff 并生成结构化 Commit Message 与 PR 描述",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "smartcommit": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "demo": "node examples/demo.js"
+  },
+  "keywords": ["ai", "agent", "git", "commit", "code-review", "multi-agent"],
+  "license": "MIT"
+}
